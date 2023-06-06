@@ -1,7 +1,7 @@
 ## Collectibles, trinkets and cards
 To create unlocks you must use the `UnlockAPI.Library.RegisterCollectible, UnlockAPI.Library.RegisterTrinket, UnlockAPI.Library.RegisterCard` functions.
 
-### Function structure
+### RegisterCollectible/RegisterTrinket/RegisterCard functions
 `UnlockAPI.Library:RegisterCollectible(playerUnlockName, collectibleType, unlockRequirements, achievementGfx)`
 
 `UnlockAPI.Library:RegisterTrinket(playerUnlockName, trinketType, unlockRequirements, achievementGfx)`
