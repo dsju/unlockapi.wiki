@@ -1,1 +1,15 @@
+## Collectibles, trinkets and cards
 To create unlocks you must use the `UnlockAPI.Library.RegisterCollectible, UnlockAPI.Library.RegisterTrinket, UnlockAPI.Library.RegisterCard` functions.
+
+### Function structure
+`UnlockAPI.Library:RegisterCollectible(playerUnlockName, collectibleType, unlockRequirements, achievementGfx)`
+
+`UnlockAPI.Library:RegisterTrinket(playerUnlockName, trinketType, unlockRequirements, achievementGfx)`
+
+`UnlockAPI.Library:RegisterCard(playerUnlockName, cardId, unlockRequirements, achievementGfx)`
+* `playerUnlockName` : Name of the character that completes the unlock, specified in `players.xml` (or their display name). For tainted characters you must also add "t." at the start of their name (ex. to keep track of tainted Isaac's completion marks `characterName` must be `"t.Isaac"` instead of `"Isaac"`).
+* `collectibleType`/`trinketType`/`cardId` : The id of the collectible/trinket/card that is being locked.
+* `unlockRequirements` : The requirements for the unlock to be completed (see [RequirementType](https://github.com/dsju/unlockapi/wiki/Enums#requirementtype))
+
+## Entities and custom entries
+They player can also register "locked" entities that trigger a custom callback when they spawn (WIP) and create custom entries that do nothing but [can manually be checked if they are unlocked or not]()
