@@ -13,7 +13,7 @@ To create unlocks you must use the `UnlockAPI.Library.RegisterCollectible, Unloc
 * `achievementGfx` : The spritesheet for the unlock paper that appears when unlocked, start with `"!!NOPAPER!"` to show text, leave nil to show nothing.
 
 ## Entities and custom entries
-They player can also register "locked" entities that trigger a custom callback when they spawn (WIP) and create custom entries that do nothing but [can manually be checked if they are unlocked or not]()
+They player can also register "locked" entities that trigger custom callbacks when they spawn and create custom entries that do nothing but [can manually be checked if they are unlocked or not]()
 
 ### RegisterEntity function
 `UnlockAPI.Library:RegisterEntity(playerUnlockName, entityType, entityVariant, entitySubType, unlockRequirements, achievementGfx)`
