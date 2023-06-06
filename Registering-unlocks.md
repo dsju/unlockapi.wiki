@@ -10,6 +10,16 @@ To create unlocks you must use the `UnlockAPI.Library.RegisterCollectible, Unloc
 * `playerUnlockName` : Name of the character that completes the unlock, specified in `players.xml` (or their display name). For tainted characters you must also add "t." at the start of their name (ex. to keep track of tainted Isaac's completion marks `characterName` must be `"t.Isaac"` instead of `"Isaac"`).
 * `collectibleType`/`trinketType`/`cardId` : The id of the collectible/trinket/card that is being locked.
 * `unlockRequirements` : The requirements for the unlock to be completed (see [RequirementType](https://github.com/dsju/unlockapi/wiki/Enums#requirementtype))
+* `achievementGfx` : The spritesheet for the unlock paper that appears when unlocked, start with `"!!NOPAPER!"` to show text, leave nil to show nothing.
 
 ## Entities and custom entries
 They player can also register "locked" entities that trigger a custom callback when they spawn (WIP) and create custom entries that do nothing but [can manually be checked if they are unlocked or not]()
+
+### RegisterEntity function
+`UnlockAPI.Library:RegisterEntity(playerUnlockName, entityType, entityVariant, entitySubType, unlockRequirements, achievementGfx)`
+* `playerUnlockName` : Name of the character that completes the unlock, specified in `players.xml` (or their display name). For tainted characters you must also add "t." at the start of their name (ex. to keep track of tainted Isaac's completion marks `characterName` must be `"t.Isaac"` instead of `"Isaac"`).
+* `entityType` : The id of the entity
+* `entityVariant` : The variant of the entity, leave nil to ignore
+* `entitySubType` : The subtype of the entity, leave nil to ignore
+* `unlockRequirements` : The requirements for the unlock to be completed (see [RequirementType](https://github.com/dsju/unlockapi/wiki/Enums#requirementtype))
+* `achievementGfx` : The spritesheet for the unlock paper that appears when unlocked, start with `"!!NOPAPER!"` to show text, leave nil to show nothing.
