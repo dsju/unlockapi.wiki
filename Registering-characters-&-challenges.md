@@ -3,7 +3,7 @@ To keep track of the completion marks of a character you must first register the
 ### RegisterPlayer function
 `UnlockAPI.Library:RegisterPlayer(modName, characterName)`
 * `modName` : Name of the mod, as specified in `core.lua`
-* `characterName` : Name of the character, specified in `players.xml`. For tainted characters you must also add "t." at the start of their name (ex. to keep track of tainted Isaac's completion marks `characterName` must be `"t.Isaac"` instead of `"Isaac"`).
+* `characterName` : Name of the character, specified in `players.xml` (or their display name). For tainted characters you must also add "t." at the start of their name (ex. to keep track of tainted Isaac's completion marks `characterName` must be `"t.Isaac"` instead of `"Isaac"`).
 
 #### Edgecase
 If your player has a name that is already used by the game (for example a d-side character might also use the name Isaac, you can create a display name for this character, to correctly save their data.
