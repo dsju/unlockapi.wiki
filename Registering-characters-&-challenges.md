@@ -1,4 +1,3 @@
-# Registering characters & challenges
 To keep track of the completion marks of a character you must first register them using the `UnlockAPI.Library.RegisterPlayer` function. The same applies for challenges, however this time using the `UnlockAPI.Library.RegisterChallenge` function.
 
 ### RegisterPlayer function
