@@ -1,7 +1,7 @@
 ## RequirementType
 To lock achievements behind certain bosses you must use the RequirementType enum (`UnlockAPI.Enums.RequirementType`). It consists of bitmasks you can combine to create unlock combinations.
 
-### Examples:
+#### Examples:
 To lock something behind Mom's Heart you would do:
 
 `UnlockAPI.Enums.RequirementType.MOMSHEART`
