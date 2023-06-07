@@ -24,6 +24,8 @@ They player can also register "locked" entities that trigger custom callbacks wh
 * `unlockRequirements` : The requirements for the unlock to be completed (see [RequirementType](https://github.com/dsju/unlockapi/wiki/Enums#requirementtype))
 * `achievementGfx` : The spritesheet for the unlock paper that appears when unlocked, start with `"!!NOPAPER!!"` to show text, leave nil to show nothing.
 
+***
+
 ### RegisterCustomEntry function
 `UnlockAPI.Library:RegisterCustomEntry(playerUnlockName, entryName, unlockRequirements, achievementGfx)`
 * `playerUnlockName` : Name of the character that completes the unlock, specified in `players.xml` (or their display name). For tainted characters you must also add "t." at the start of their name (ex. to keep track of tainted Isaac's completion marks `characterName` must be `"t.Isaac"` instead of `"Isaac"`).
