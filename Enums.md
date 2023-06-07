@@ -31,4 +31,4 @@ Gets called when you complete the specified unlock. `achievementId` is the `coll
 
 * `MC_BEAT_REQUIREMENT` : (`player`, `requirementId`), `requirementId`
 
-Gets called when a specific boss/unlock is completed (ex. unlocking a tainted or beating boss rush/a quest boss etc.). Will **NOT** work for combinations of bosses. **Can** be used with `UnlockAPI.Enums.RequirementType.HARDMODE` to only be triggered when hard-mode is enabled.
+Gets called when a specific boss/unlock is completed (ex. unlocking a tainted or beating boss rush/a quest boss etc.). Will **NOT** work if the optional argument is a combinations of bosses. **Can** be used with `UnlockAPI.Enums.RequirementType.HARDMODE` to only be triggered when hard-mode is enabled.
