@@ -8,7 +8,7 @@ To keep track of the completion marks of a character you must first register the
 
 ***
 
-If your player has a name that is already used by the game (for example a d-side character might also use the name Isaac, you can create a display name for this character, to correctly save their data.
+If your player has a name that is already used by the game (for example a d-side character might also use the name Isaac), you can create a display name for this character, to correctly save their data.
 
 ### RegisterDisplayName function
 `UnlockAPI.Library:RegisterPlayer(playerName, playerType)`
