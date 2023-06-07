@@ -4,4 +4,4 @@ Welcome to the unlockapi wiki!
 * [Registering characters & challenges](https://github.com/dsju/unlockapi/wiki/Registering-characters-&-challenges)
 * [Registering unlocks](https://github.com/dsju/unlockapi/wiki/Registering-unlocks)
 * Checking unlocks
-* Custom callbacks (WIP)
+* [Enums](https://github.com/dsju/unlockapi/wiki/Enums)
