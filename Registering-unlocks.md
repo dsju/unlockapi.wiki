@@ -22,4 +22,4 @@ They player can also register "locked" entities that trigger custom callbacks wh
 * `entityVariant` : The variant of the entity, leave nil to ignore
 * `entitySubType` : The subtype of the entity, leave nil to ignore
 * `unlockRequirements` : The requirements for the unlock to be completed (see [RequirementType](https://github.com/dsju/unlockapi/wiki/Enums#requirementtype))
-* `achievementGfx` : The spritesheet for the unlock paper that appears when unlocked, start with `"!!NOPAPER!"` to show text, leave nil to show nothing.
+* `achievementGfx` : The spritesheet for the unlock paper that appears when unlocked, start with `"!!NOPAPER!!"` to show text, leave nil to show nothing.
