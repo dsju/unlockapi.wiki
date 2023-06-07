@@ -18,7 +18,8 @@ If your player has a name that is already used by the game (for example a d-side
 ***
 
 ### RegisterChallenge function
-`UnlockAPI.Library:RegisterChallenge(modName, challengeName, finalStage)`
+`UnlockAPI.Library:RegisterChallenge(modName, challengeName, finalStage, achievementGfx)`
 * `modName` : Name of the mod, as specified in `core.lua`
 * `characterName` : Name of the challenge, the same as the one in `challenges.xml`
 * `finalStage` : The final stage of the challenge. (ex. Pitch BLack ends at Depths II, so `finalStage` will be `LevelStage.STAGE3_2`).
+* `achievementGfx` : The spritesheet for the unlock paper that appears when the challenge is completed, start with `"!!NOPAPER!!"` to show text, leave nil to show nothing.
