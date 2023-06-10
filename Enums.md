@@ -36,7 +36,9 @@ To lock something behind hard-mode Hush, Satan and Mega Satan you would do:
 `UnlockAPI.Enums.RequirementType.HARDMODE | UnlockAPI.Enums.RequirementType.HUSH | UnlockAPI.Enums.RequirementType.SATAN | UnlockAPI.Enums.RequirementType.MEGASATAN`
 
 ## ModCallbacksCustom
-The mods custom callbacks, can be bound through `[mod reference].AddCallback`. They are:
+The mods custom callbacks, can be bound through `[mod reference].AddCallback`.
+
+#### Values
 
 * `MC_PRE_LOCKED_ENTITY_SPAWN` : `(entityType, entityVariant, entitySubType)`, `entityType`
 
