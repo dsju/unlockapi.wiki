@@ -5,3 +5,4 @@ Welcome to the unlockapi wiki!
 * [Registering unlocks](https://github.com/dsju/unlockapi/wiki/Registering-unlocks)
 * Checking unlocks
 * [Enums](https://github.com/dsju/unlockapi/wiki/Enums)
+* Commands
