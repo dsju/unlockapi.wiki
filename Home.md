@@ -6,4 +6,4 @@ Welcome to the unlockapi wiki!
 * [Registering unlocks](https://github.com/dsju/unlockapi/wiki/Registering-unlocks)
 * [Checking unlocks](https://github.com/dsju/unlockapi/wiki/Checking-unlocks)
 * [Custom Callbacks](https://github.com/dsju/unlockapi/wiki/Enums#modcallbackscustom)
-* Commands
+* [Commands](https://github.com/dsju/unlockapi/wiki/Commands)
