@@ -1,3 +1,5 @@
+You can use these functions to check if the player has unlocked specific things:
+
 ### IsTaintedUnlocked function
 `UnlockAPI.Library:IsTaintedUnlocked(playerName)`
 * `playerName` : Name of the tainted/regular character.
