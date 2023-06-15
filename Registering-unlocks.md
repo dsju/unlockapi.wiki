@@ -32,3 +32,14 @@ They player can also register "locked" entities that trigger [custom callbacks](
 * `entryName` : Name of the entry, should be distinct (ex. `"MyModShawnBeatsHush"`)
 * `unlockRequirements` : The requirements for the unlock to be completed (see [RequirementType](https://github.com/dsju/unlockapi/wiki/Enums#requirementtype))
 * `achievementGfx` : The spritesheet for the unlock paper that appears when unlocked, start with `"!!NOPAPER!!"` to show text, leave nil to show nothing.
+
+## Tainted characters
+You can lock tainted characters behind the closet in Home using the RegisterTaintedCharacter function
+
+### RegisterTaintedCharacter function
+`UnlockAPI.Library:RegisterTaintedCharacter(playerName, taintedPlayerName, taintedPlayerSpritesheet, achievementGfx)`
+* `playerName` : Name of the character that unlocks the tainted (same as the one specified in players.xml)
+* `taintedPlayerName` : Name of the tainted character (the same as the one specified in players.xml)
+* `taintedPlayerSpritesheet` : Path to the spritesheet of the tainted character (eg. /gfx/characters/character_001_isaac.png)
+* `achievementGfx` : The spritesheet for the unlock paper that appears when unlocked, start with `"!!NOPAPER!!"` to show text, leave nil to show nothing.
+
